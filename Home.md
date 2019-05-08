@@ -1,2 +1,1 @@
-Welcome to the WanezGD_Tools wiki!
-
+Information of this wiki can be found inside the program itself.
