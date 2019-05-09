@@ -1,4 +1,4 @@
-# May 9, 2019 :: Release - v0.1
+# May 9, 2019 :: Release - v0.1.0
 
 The start of the the progam's testing phase has begun!
 
